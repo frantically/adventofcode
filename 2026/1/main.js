@@ -1,4 +1,4 @@
-utils = require('../../utils.js')
+utils = require('../utils.js')
 
 input = utils.fileToArray('input.txt')
     .map(line => parseInt(line))
