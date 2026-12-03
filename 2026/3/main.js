@@ -30,12 +30,12 @@ function countSquaresPart2(input, row, col) {
     return squares
 }
 
-function countSquares(input, counter) {
+function countSquares(input, locator) {
     var squares = 0
     for(var row = 0; row < input.length; row++) {
         for(var col=0; col < input[row].length; col++) {
             if(input[row][col] == "#") {
-                squares += counter(input, row, col)
+                squares += locator(input, row, col)
             }
         }
     }
